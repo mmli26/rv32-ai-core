@@ -1,0 +1,15 @@
+rtl/core/riscv_pkg.sv
+rtl/core/alu.sv
+rtl/core/imm_gen.sv
+rtl/core/control_unit.sv
+rtl/core/register_file.sv
+rtl/core/branch_predictor.sv
+rtl/core/hazard_unit.sv
+rtl/core/forward_unit.sv
+rtl/core/fetch_stage.sv
+rtl/core/decode_stage.sv
+rtl/core/execute_stage.sv
+rtl/core/memory_stage.sv
+rtl/core/riscv_top.sv
+rtl/memory/ram.sv
+rtl/soc/soc_top.sv
